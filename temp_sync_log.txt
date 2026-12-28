@@ -1,2 +1,11 @@
 Папка: esp32
 Сообщение коммита: "Обновление версии 1.0.21"
+[main 3a4f163] ╨Ю╨▒╨╜╨╛╨▓╨╗╨╡╨╜╨╕╨╡ ╨▓╨╡╤А╤Б╨╕╨╕ 1.0.21
+ 2 files changed, 5 insertions(+), 23 deletions(-)
+From https://github.com/xserge60/esp32
+ * branch            main       -> FETCH_HEAD
+error: cannot rebase: You have unstaged changes.
+error: Please commit or stash them.
+To https://github.com/xserge60/esp32.git
+   2041f9a..3a4f163  main -> main
+--- Синхронизация завершена ---
